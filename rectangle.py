@@ -1,3 +1,4 @@
+#Simone Frazier CIS261 Rectangle Lab
 class Rectangle:
     def __init__(self, height, width):
         self.height = height
